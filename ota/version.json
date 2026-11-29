@@ -1,7 +1,7 @@
 {
-    "version":  "0.3.395",
-    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v0.3.395.bin",
-    "size":  3929088,
-    "sha256":  "e3b377ffad1849a4354ba53afbd9c3f942b470f6961fd14b49ae3fdd6119b413",
-    "notes":  "v0.3.395 - OTOMATIK BASLIK VE KOMPAKT HARITA TELIFI"
+    "version":  "3.57",
+    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.57.bin",
+    "size":  3971088,
+    "sha256":  "583b56cf95fae45e135ebd18ebb372a710896b7b11bde903961e1057b82e419a",
+    "notes":  "Arayüz iyileştirmeleri"
 }
