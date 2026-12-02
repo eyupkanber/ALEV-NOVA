@@ -1,7 +1,7 @@
 {
-    "version":  "3.57",
-    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.57.bin",
-    "size":  3971088,
-    "sha256":  "583b56cf95fae45e135ebd18ebb372a710896b7b11bde903961e1057b82e419a",
-    "notes":  "Arayüz iyileştirmeleri"
+    "version":  "3.58",
+    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.58.bin",
+    "size":  3987456,
+    "sha256":  "a7f821b7c276581c6c2801a7124fe471cfc8777f6a9adc16da9a6acfdc8325f9",
+    "notes":  "HAVA BG OTOMATIK ONARIM / LLOTA UZAK YETKI"
 }
