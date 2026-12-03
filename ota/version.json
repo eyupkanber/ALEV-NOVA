@@ -1,7 +1,7 @@
 {
-    "version":  "3.58",
-    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.58.bin",
-    "size":  3987456,
-    "sha256":  "a7f821b7c276581c6c2801a7124fe471cfc8777f6a9adc16da9a6acfdc8325f9",
-    "notes":  "HAVA BG OTOMATIK ONARIM / LLOTA UZAK YETKI"
+    "version":  "3.59",
+    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.59.bin",
+    "size":  3995728,
+    "sha256":  "b0ecbdce87aecd5cbaab1a49a182e8fbb4b217788fcdbd16cbbbb7945b9e5f6b",
+    "notes":  "APRS-IS STABILITE / GPS DR"
 }
