@@ -1,7 +1,7 @@
 {
-    "version":  "3.59",
-    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.59.bin",
-    "size":  3995728,
-    "sha256":  "b0ecbdce87aecd5cbaab1a49a182e8fbb4b217788fcdbd16cbbbb7945b9e5f6b",
-    "notes":  "APRS-IS STABILITE / GPS DR"
+    "version":  "3.65",
+    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.65.bin",
+    "size":  3999504,
+    "sha256":  "cd959bbaad649ec1ed3a06ae8214b5f42fa98c3e3d04190a74fd17d815d28850",
+    "notes":  "GPS DR ve Hold, Harita iyileştirmeleri"
 }
