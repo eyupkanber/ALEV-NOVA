@@ -1,7 +1,7 @@
 {
-    "version":  "3.65",
-    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.65.bin",
-    "size":  3999504,
-    "sha256":  "cd959bbaad649ec1ed3a06ae8214b5f42fa98c3e3d04190a74fd17d815d28850",
-    "notes":  "GPS DR ve Hold, Harita iyileştirmeleri"
+    "version":  "3.83",
+    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.83.bin",
+    "size":  4052256,
+    "sha256":  "64190cd75e28cb1d9e8e074e494b0e76dac5748364a8fb1a0f9fa3a28aa5f154",
+    "notes":  "GPS MONITOR SEYIR ORTAK TASARIM"
 }
