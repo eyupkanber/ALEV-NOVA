@@ -1,7 +1,7 @@
 {
-    "version":  "4.20",
-    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v4.20.bin",
-    "size":  4096656,
-    "sha256":  "b308c4fdbc708cdfc68d7bf63e4e066b06a10176600d1fea149cc1b8b0768391",
-    "notes":  "v4.20 TA1EE NVS64 kontrollu test"
+    "version":  "4.21",
+    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v4.21.bin",
+    "size":  4097216,
+    "sha256":  "432c88c68e70f459da4754b4db972859ce0c077ca2e03495789b2b52eb8e6e36",
+    "notes":  "v4.21 TA1EE NVS64 bos alan testi"
 }
