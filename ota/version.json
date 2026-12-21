@@ -1,7 +1,7 @@
 {
-    "version":  "3.83",
-    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v3.83.bin",
-    "size":  4052256,
-    "sha256":  "64190cd75e28cb1d9e8e074e494b0e76dac5748364a8fb1a0f9fa3a28aa5f154",
-    "notes":  "GPS MONITOR SEYIR ORTAK TASARIM"
+    "version":  "4.20",
+    "url":  "https://raw.githubusercontent.com/eyupkanber/ALEV-NOVA/ota-firmware/ALEV_NOVA_v4.20.bin",
+    "size":  4096656,
+    "sha256":  "b308c4fdbc708cdfc68d7bf63e4e066b06a10176600d1fea149cc1b8b0768391",
+    "notes":  "v4.20 TA1EE NVS64 kontrollu test"
 }
